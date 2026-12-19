@@ -4,5 +4,11 @@
         "editor.formatOnSave": false
     },
     "problems.decorations.enabled": true,
-    "editor.inlineSuggest.enabled": false
+    "editor.inlineSuggest.enabled": false,
+
+    "explorer.decorations.badges": false,
+    "explorer.decorations.colors": false,
+
+    "workbench.editor.decorations.badges": false,
+    "workbench.editor.decorations.colors": false
 }

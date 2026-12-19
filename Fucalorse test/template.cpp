@@ -87,3 +87,5 @@ int main()
 
     return 0;
 }
+
+//g++ test.cpp -O2 -o out && ./out < in.txt
